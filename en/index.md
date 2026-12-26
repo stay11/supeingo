@@ -8,7 +8,7 @@ description: "Four levels from first words to B1, plus courses matched to DELE A
 # Spanish Vocabulary - Hoshitan
 
 Hoshitan is a Spanish vocabulary app. It gives you just today's words, and the words you learn turn into stars.
-Four levels from first words to B1, plus courses matched to DELE A1–B1. No account needed. All study features work offline (ads use the network).
+Four levels from first words to B1, plus courses matched to DELE A1–B1. Available for iPhone, iPad and Android. No account needed. All study features work offline (ads use the network).
 
 [View on the App Store](https://apps.apple.com/app/id1606509100)
 
@@ -26,10 +26,14 @@ We reply in order, as far as we can.
 ### There is no sound
 - Check the device volume and the silent switch
 - Check Settings → Volume in the app
-- Words, meanings and examples use the text-to-speech voices on your device. In the device's Settings → Accessibility → Read & Speak (Spoken Content) → Voices, check that an English voice is installed, as well as voices for Spanish
+- Words, meanings and examples use the text-to-speech voices on your device. Check that voices for both English and Spanish are installed
+  - iPhone and iPad: Settings → Accessibility → Read & Speak (Spoken Content) → Voices
+  - Android: search for "Text-to-speech" in the device's Settings
 
 ### I want to remove ads
-Buy it from Settings → Remove Ads. One purchase removes all banner and full-screen ads. After changing devices or reinstalling the app, tap Settings → Restore Purchase (you will not be charged again).
+**iPhone and iPad:** Buy it from Settings → Remove Ads. One purchase removes all banner and full-screen ads. After changing devices or reinstalling the app, tap Settings → Restore Purchase (you will not be charged again).
+
+**Android:** There is no purchase to remove ads. All study features are free.
 
 ### I am changing devices
 Go to Settings → Export / import data and copy the code. Paste it on the same screen on the new device, and your study record comes back.
