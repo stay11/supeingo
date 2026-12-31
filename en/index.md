@@ -12,6 +12,8 @@ Four levels from first words to B1, plus courses matched to DELE A1–B1. Availa
 
 [View on the App Store](https://apps.apple.com/app/id1606509100)
 
+[View on Google Play](https://play.google.com/store/apps/details?id=com.supeintango)
+
 ## Contact
 
 For problems and requests, please write to:

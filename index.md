@@ -7,6 +7,8 @@
 
 [App Store で見る](https://apps.apple.com/app/id1606509100)
 
+[Google Play で見る](https://play.google.com/store/apps/details?id=com.supeintango)
+
 ## お問い合わせ
 
 不具合のご報告・ご要望は、こちらまでお願いします。
